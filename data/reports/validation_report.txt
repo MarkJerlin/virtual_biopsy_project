@@ -1,0 +1,13 @@
+VIRTUAL BIOPSY AI — VALIDATION REPORT
+=============================================
+Accuracy    : 98.9%
+Sensitivity : 100.0%
+Specificity : 98.0%
+Precision   : 97.5%
+F1 Score    : 98.7%
+AUC-ROC     : 100.0%
+=============================================
+True Positives  : 268
+True Negatives  : 345
+False Positives : 7
+False Negatives : 0
